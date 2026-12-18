@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Roomie Sync — New Task</title>
+    <link rel="stylesheet" href="/stylesheets/style.css">
+</head>
+
+<body>
+    <header class="topbar">
+        <a class="brand" href="/dashboard">Roomie<span>Sync</span></a>
+        <nav>
+            <a href="/dashboard">Tasks</a>
+            <a href="/events">Events</a>
+            <a class="active" href="/new-task">New Task</a>
+            <a href="/new-event">New Event</a>
+        </nav>
+        <button class="text-button" id="logout">Sign out</button>
+    </header>
+    
+    <main class="page narrow">
+        <a class="back-link" href="/dashboard">← Back to tasks</a>
+        <section class="panel">
+            <p class="eyebrow">SHARED RESPONSIBILITY</p>
+            <h1>Create a task</h1>
+            <p class="muted">Add a task and choose who is responsible for it.</p>
+            <div id="message" class="message"></div>
+            
+            <form id="taskForm">
+                <label>Task title
+                    <input id="title" required maxlength="240" placeholder="e.g. Take out the recycling">
+                </label>
+
+                <label>Due date
+                    <input id="due_date" type="date">
+                </label>
+                
+                <label>Assign to
+                    <select id="assigned_to" required></select>
+
+                </label>
+
+                <label>Attach to an event (optional)
+                    <select id="event_id">
+                        <option value="">No event</option>
+                    </select>
+                </label>
+                <button class="primary" type="submit">Create task</button>
+            </form>
+        </section>
+    </main>
+    <script src="/javascripts/app.js"></script>
+    
+    </body>
+    </html>

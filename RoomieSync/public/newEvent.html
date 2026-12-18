@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Roomie Sync — New Event</title>
+    <link rel="stylesheet" href="/stylesheets/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <a class="brand" href="/dashboard">Roomie<span>Sync</span></a>
+        <nav>
+            <a href="/dashboard">Tasks</a>
+            <a href="/events">Events</a>
+            <a href="/new-task">New Task</a>
+            <a class="active" href="/new-event">New Event</a>
+        </nav>
+        <button class="text-button" id="logout">Sign out</button>
+    </header>
+    
+    <main class="page narrow">
+        <a class="back-link" href="/events">← Back to events</a>
+        <section class="panel">
+            <p class="eyebrow">MAKE A PLAN</p>
+            <h1>Create an event</h1>
+            <p class="muted">Add optional prep tasks now, or add them later.</p>
+            
+            <div id="message" class="message"></div>
+            
+            <form id="eventForm">
+                <label>Event name
+                    <input id="event_name" required maxlength="160" placeholder="e.g. Roommate dinner">
+                </label>
+                
+                <label>Event date
+                    <input id="event_date" type="date">
+                </label>
+                
+                <div class="rule"></div>
+                
+                <div class="section-head">
+                    <h2>Preparation tasks</h2>
+                    <button type="button" class="secondary small" id="addPrep">＋ Add task</button>
+                </div>
+                
+                <div id="prepRows"></div>
+                <button class="primary" type="submit">Create event</button>
+            </form>
+        </section>
+    </main>
+    
+    <script src="/javascripts/app.js"></script>
+</body>
+</html>

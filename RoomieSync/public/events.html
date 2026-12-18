@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Roomie Sync — Events</title>
+    <link rel="stylesheet" href="/stylesheets/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <a class="brand" href="/dashboard">Roomie<span>Sync</span></a>
+        <nav>
+            <a href="/dashboard">Tasks</a>
+            <a class="active" href="/events">Events</a>
+            <a href="/new-task">New Task</a>
+            <a href="/new-event">New Event</a>
+        </nav>
+        <button class="text-button" id="logout">Sign out</button>
+    </header>
+    
+    <main class="page">
+        <div class="page-heading">
+            <div>
+                <p class="eyebrow">PLAN TOGETHER</p>
+                <h1>Household events</h1>
+                <p class="muted">See what's coming up and keep the preparation organized.</p>
+            </div>
+            <a class="primary" href="/new-event">＋ New event</a>
+        </div>
+        
+        <div id="message" class="message"></div>
+
+        <div id="eventList" class="event-grid"></div>
+    </main>
+    <script src="/javascripts/app.js"></script>
+</body>
+</html>

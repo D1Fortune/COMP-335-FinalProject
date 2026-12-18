@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Roomie Sync — Dispute task</title>
+    <link rel="stylesheet" href="/stylesheets/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <a class="brand" href="/dashboard">Roomie<span>Sync</span></a>
+        <nav>
+            <a href="/dashboard">Tasks</a>
+            <a href="/events">Events</a>
+            <a href="/new-task">New Task</a>
+            <a href="/new-event">New Event</a>
+        </nav>
+        <button class="text-button" id="logout">Sign out</button>
+    </header>
+
+    <main class="page narrow">
+        <a id="backLink" class="back-link" href="/dashboard">← Back</a>
+        <section class="panel">
+            <p class="eyebrow">LET'S WORK IT OUT</p>
+            <h1>Can't take this task right now?</h1>
+            <p class="muted">It's okay to explain what is getting in the way. Roomie Sync encourages you to talk it through in person and agree on a fair next step.</p>
+            
+            <div class="talk-callout">
+                <strong>Time for a roommate conversation.</strong>
+                <p>Please talk with your roommate in person before deciding how to move forward. A quick conversation can help you find another time, share the work, or get what you need.</p>
+            </div>
+            
+            <h2>What's the reason?</h2>
+            <div id="message" class="message"></div>
+            
+            <form id="disputeForm">
+                <div class="reason-list">
+                    <label class="reason">
+                        <input type="radio" name="reason" value="I don't have the supplies or resources right now." required>
+                        <span>
+                            <strong>I'm missing something</strong>
+                            <small>I don't have the supplies or resources right now.</small>
+                        </span>
+                    </label>
+                    
+                    <label class="reason">
+                        <input type="radio" name="reason" value="I have a scheduling conflict.">
+                        <span>
+                            <strong>Scheduling conflict</strong>
+                            <small>I have another commitment or can't make the deadline.</small>
+                        </span>
+                    </label>
+                    <label class="reason">
+                        <input type="radio" name="reason" value="I need help or clarification before I can do this.">
+                        <span>
+                            <strong>I need help or clarification</strong>
+                            <small>I need more information or help before I can do this.</small>
+                        </span>
+                    </label>
+                </div>
+                <label>
+                    Optional note
+                    <textarea id="note" rows="3" maxlength="500" placeholder="Add a little more context (optional)"></textarea>
+                </label>
+                
+                <button class="primary full" type="submit">Submit dispute</button>
+            </form>
+        </section>
+    </main>
+    
+    <script src="/javascripts/app.js"></script>
+</body>
+</html>

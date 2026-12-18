@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Roomie Sync — Sign in</title>
+    <link rel="stylesheet" href="/stylesheets/style.css">
+</head>
+<body class="auth-page">
+    <main class="auth-card">
+        <div class="brand">Roomie<span>Sync</span></div>
+        <p class="muted">A better way to share the space.</p>
+        <h1>Welcome back</h1>
+        
+        <div id="message" class="message"></div>
+
+        <form id="loginForm">
+            <label>Username or email
+                <input name="username" autocomplete="username" required>
+            </label>
+            
+            <label>Password
+                <input name="password" type="password" autocomplete="current-password" required>
+            </label>
+            
+            <button class="primary full" type="submit">Sign in</button>
+        </form>
+
+        <p class="auth-foot">New to Roomie Sync? <a href="/signup">Create an account</a></p>
+    
+    </main>
+    
+    <script src="/javascripts/auth.js"></script>
+</body>
+</html>

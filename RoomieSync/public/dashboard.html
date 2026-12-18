@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Roomie Sync — Tasks</title>
+    <link rel="stylesheet" href="/stylesheets/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <a class="brand" href="/dashboard">Roomie<span>Sync</span></a>
+        <nav>
+            <a class="active" href="/dashboard">Tasks</a>
+            <a href="/events">Events</a>
+            <a href="/new-task">New Task</a>
+            <a href="/new-event">New Event</a>
+        </nav>
+        <button class="text-button" id="logout">Sign out</button>
+    </header>
+    <main class="page">
+        <div class="page-heading">
+            <div>
+                <p class="eyebrow">YOUR HOUSEHOLD</p>
+                <h1>Shared tasks</h1>
+                <p class="muted" id="welcome"></p>
+            </div>
+            <a class="primary" href="/new-task">＋ New task</a>
+        </div>
+        <div class="household-banner" id="household"></div>
+        <div class="toolbar">
+            <div class="filter-tabs">
+                <button class="filter active" data-filter="all">All tasks</button>
+                <button class="filter" data-filter="mine">My tasks</button>
+                <button class="filter" data-filter="roommate">Roommate's tasks</button>
+            </div>
+            <select id="statusFilter">
+                <option value="all">All statuses</option>
+                <option>pending</option>
+                <option>accepted</option>
+                <option>disputed</option>
+                <option>done</option>
+            </select>
+        </div>
+        <div id="taskList" class="task-list"></div>
+        <div id="message" class="message"></div>
+    </main>
+    <script src="/javascripts/app.js"></script>
+</body>
+</html>

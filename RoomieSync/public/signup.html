@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Roomie Sync — Create account</title>
+    <link rel="stylesheet" href="/stylesheets/style.css">
+</head>
+<body class="auth-page">
+    <main class="auth-card signup-card">
+        <div class="brand">Roomie<span>Sync</span></div>
+        <p class="muted">Make shared living a little easier.</p>
+        <h1>Create a new account</h1>
+        <div id="message" class="message"></div>
+
+        <form id="signupForm">
+
+            <label>Full Name
+                <input type="text" name="fullname" placeholder="Full Name" required autofocus>
+            </label>
+            
+            <label>Preferred Name
+                <input type="text" name="prefer" placeholder="Preferred Name" required>
+            </label>
+            
+            <label>Username or email address
+                <input type="text" name="username" placeholder="Username or email address" autocomplete="username" required>
+            </label>
+            
+            <label>Password
+                <input type="password" name="password" id="password" minlength="8" placeholder="At least 8 characters" autocomplete="new-password" required>
+            </label>
+            
+            <label class="checkline">
+                <input type="checkbox" id="showPassword"> Show password
+            </label>
+            
+            <div class="rule"></div>
+            
+            <h2 class="form-subtitle">Your household</h2>
+            
+            <div class="choice-row">
+                <label class="radio-label">
+                    <input type="radio" name="household_action" value="create" checked> Create a household</label>
+                    <label class="radio-label">
+                        <input type="radio" name="household_action" value="join"> Join with a code
+                    </label>
+            </div>
+            
+            <label id="joinCodeWrap" class="hidden">Household join code
+                <input name="join_code" id="join_code" placeholder="Enter your roommate's code">
+            </label>
+            
+            <button class="primary full" type="submit">Sign up</button>
+        </form>
+        
+        <p class="auth-foot">Already have an account? <a href="/login">Sign in here</a></p>
+    </main>
+    <script src="/javascripts/auth.js"></script>
+</body>
+</html>
